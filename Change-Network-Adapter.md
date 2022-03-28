@@ -9,7 +9,9 @@ The network configuration on every computer is almost certainly going to be diff
      a. look for your adapters name in my case it is wlo2
 
      b.  Output will look like this:
-         ![terminal output](https://drive.google.com/file/d/1L9taz8kLCdEZ8f1Cm_LNOT94rgDqTbp_/view?usp=sharing)
+         
+![Screenshot_2022-03-27_22-07-05](https://user-images.githubusercontent.com/69949521/160315865-b79f1af1-cbb5-4794-a90d-9ca4301b5f20.png)
+
 
 4. in your editor find the network section in conky.conf line #69 
    note that there are 2 network adapters, enp0s25 and wlo2, enp0s25 is the wired adpater, and wlo2 is the wireless adapter. Highlight the 
