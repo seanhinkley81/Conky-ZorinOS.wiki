@@ -23,14 +23,19 @@ sudo apt install lmsensors -y
 Open Terminal
 
 cd ~
+
 git clone https://github.com/seanhinkley81/Conky-ZorinOS .conky
 
 # Create Autorun File
 In terminal 
+
 cat >> conk.sh
-#!/bin/bash
-wait 10 & conky -c ~/.conky/conky.conf
-<CTRL+C>
+> #!/bin/bash
+
+> wait 10 & conky -c ~/.conky/conky.conf
+
+> <CTRL+C>
+
 chmod u+x conky.sh
 
 #  Setup Auto Launch
