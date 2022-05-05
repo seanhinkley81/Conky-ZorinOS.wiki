@@ -18,4 +18,19 @@ The network configuration on every computer is almost certainly going to be diff
    device you wish to update, and use the replace function (usually ctrl+h). And replace the adapter name with the one you found in terminal.
 5. Save conky.conf, conky should auto restart. if not in terminal type 'killall conky' then 'conky -c ~./conky/conky.conf'
 
+# # Change/Add Drive Volumes 
+1. Open Conky.conf in your editor of choice ~/.conky/conky.conf
+2. Find the volume line for root   
+`${color1}${font Font Awesome 6 Free:style=Solid:pixelsize=13}${font}${goto 30}Root${alignr}${fs_free} free / ${fs_size}`
+3. to Add a Volume copy the entire line, then modify the '/' value to reflect the mounted volume
+
+example Storage drive is auto-mounted in /Media/uname/Storage  this will report for the Storage Volume
+
+to use a phycical medium you can look to the physical device such as /dev/sda or /dev/sdb1 
+
+`${color1}${font Font Awesome 6 Free:style=Solid:pixelsize=13}${font}${goto 30}Storage${alignr}${fs_free /media/sean/Storage} free / ${fs_size /media/sean/Storage}`
+
+
+
+
 
